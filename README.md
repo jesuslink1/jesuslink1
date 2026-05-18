@@ -47,50 +47,6 @@
   construyendo sistemas reales, escalables y útiles 🚀
 ```
 
-```python
-class JesusRamos:
-
-    def __init__(self):
-
-        self.languages = [
-            "Python 🐍",
-            "Java ☕",
-            "JavaScript ⚡"
-        ]
-
-        self.backend = [
-            "Spring Boot",
-            "JWT",
-            "REST APIs",
-            "JPA/Hibernate"
-        ]
-
-        self.frontend = [
-            "React",
-            "Vite",
-            "Material UI"
-        ]
-
-        self.database = [
-            "PostgreSQL"
-        ]
-
-        self.tools = [
-            "Git",
-            "Maven",
-            "VS Code",
-            "IntelliJ IDEA"
-        ]
-
-    def focus(self):
-        return [
-            "Automation",
-            "Backend Architecture",
-            "Data Processing",
-            "Scalable Systems"
-        ]
-```
-
 ---
 
 # 🛠️ Stack Tecnológico
